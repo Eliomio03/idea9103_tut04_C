@@ -5,8 +5,8 @@ My chosen imaging technique, Double Exposure, was inspired by photographer Brand
 For my project, I want to emulate this visual language of overlapping images and transform it into a dynamic, animated effect, interweaving foreground and background elements in motion and imbuing the work with a sense of time.
 This approach, while possessing a surreal aesthetic and easily achieved through image blending, perfectly complemented the project's demanding visual impact.
   
-![Kidwell Local Example 1](images/Picture_1.jpg)
-![Kidwell Local Example 2][images/Picture_2.jpg]
+![Kidwell Local Example 1](assets/Picture_1.jpg)
+![Kidwell Local Example 2][assets/Picture_2.jpg]
 
 Brandon Kidwell —Sawdust of our Youth
 
