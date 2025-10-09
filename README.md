@@ -8,7 +8,7 @@ This approach, while possessing a surreal aesthetic and easily achieved through 
   
 ![Kidwell Local Example 1](assets/Kidwell_1.jpg)
 ![Kidwell Local Example 2](assets/Kidwell_2.jpg)
-### Brandon Kidwell —Sawdust of our Youth
+**Brandon Kidwell —Sawdust of our Youth**
 
 # Part 2 — Coding Technique Exploration
 To implement the animation, I'll use p5.js's image blending and transparency control techniques to simulate a double exposure effect and make it dynamic. Here are some key commands to learn:
